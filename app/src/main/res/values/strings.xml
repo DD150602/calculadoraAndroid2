@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Calculadora en andriod</string>
+    <string name="holamundo">holamundo</string>
+    <string name="calculadora_ucompensar">Calculadora Ucompensar</string>
+    <string name="n_mero_1">Número 1</string>
+    <string name="n_mero_2">Número 2</string>
+    <string name="sumar">Sumar</string>
+    <string name="restar">Restar</string>
+    <string name="multiplicar">Multiplicar</string>
+    <string name="dividir">Dividir</string>
+    <string name="limpiar">Limpiar</string>
+    <string name="resultado">Resultado:</string>
+</resources>
